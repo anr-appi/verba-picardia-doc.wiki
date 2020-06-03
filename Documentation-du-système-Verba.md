@@ -1,5 +1,3 @@
-# Documentation du système Verba
-
 Ce document a pour objectif de fournir un mode d’emploi du système informatique Verba, tel qu’il est actuellement utilisé dans le cadre du projet ANR APPI sous le nom [VerbaPicardia](https://anr-appi.univ-lille.fr). Le système Verba est commun au projet APPI et au projet [VerbaAlpina](https://www.verba-alpina.gwi.uni-muenchen.de), qui l’a conçu et mis à la disposition de la communauté scientifique. Une documentation du système tel qu’il est utilisé dans le cadre du projet VerbaAlpina est disponible [ici](https://www.verba-alpina.gwi.uni-muenchen.de/?page_id=493&db=192).
 
 Le présent document est destiné aux rédacteurs qui utilisent le système Verba pour y encoder des données et les publier en ligne. Ci-dessous sont décrits l’architecture générale du système (A), le frontend du site Web (B), la base de données (C) et le backend du site Web (D). A l’intention des utilisateurs non initiés au langage SQL, quelques requêtes utiles pour l’exploitation de la base de données sont fournies ensuite (E). Les figures qui illustrent ce document sont regroupées dans une annexe (F).
