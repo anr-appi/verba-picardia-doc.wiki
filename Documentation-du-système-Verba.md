@@ -270,19 +270,19 @@ WHERE
 
 ### F.7. Backend : identification de l’utilisateur
 
-![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-006.png)
+![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-007.png)
 
 ### F.8. Backend : transcription tool
 
-![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-007.png)
+![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-006.png)
 
 ### F.9. Transcription tool : menu déroulant des cartes
 
-![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-008.png)
+![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-009.png)
 
 ### F.10. Transcription tool : choix du concept
 
-![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-009.png)
+![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-008.png)
 
 ### F.11. Transcription tool : création d’un nouveau concept
 
@@ -318,35 +318,35 @@ WHERE
 
 ### F.19. Typisation : données non typisées
 
-![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-018.png)
+![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-019.png)
 
 ### F.20. Typisation : création d’un type morpholexical
 
-![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-019.png)
+![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-018.png)
 
 ### F.21. Typisation : sélection d’un étymon
 
-![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-020.png)
+![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-021.png)
 
 ### F.22. Typisation : création d’un nouvel étymon
 
-![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-021.png)
+![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-020.png)
 
 ### F.23. Typisation : référence au FEW
 
-![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-022.png)
+![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-023.png)
 
 ### F.24. Transcription API : la table codepage_ipa
 
-![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-023.png)
+![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-022.png)
 
 ### F.25. Transcription API : l’outil Beta -> IPA
 
-![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-024.png)
+![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-025.png)
 
 ### F.26. Vue d’ensemble : Transkription
 
-![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-025.png)
+![](https://raw.githubusercontent.com/anr-appi/verba-picardia-doc/master/verba-024.png)
 
 ### F.27. Vue d’ensemble : Stimuli/Konzepte
 
